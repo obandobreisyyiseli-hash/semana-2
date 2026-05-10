@@ -1,0 +1,6 @@
+ls
+mkdir semana 2
+cd 
+preguntas-semana2.txt
+comandos-terminal.txt
+reflexion-semana2.txt
